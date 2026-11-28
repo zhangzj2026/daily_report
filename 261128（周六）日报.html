@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>261128（周六）日报</title>
+<style>
+  :root{
+    --bg:#f4f6fa;
+    --card:#ffffff;
+    --ink:#1a2333;
+    --ink-2:#3d4a63;
+    --ink-3:#6b7a96;
+    --line:#e3e8f2;
+    --brand:#123a6d;
+    --brand-2:#1c5cb8;
+    --accent:#c0392b;
+    --shadow:0 1px 3px rgba(18,58,109,.06),0 6px 24px rgba(18,58,109,.07);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Segoe UI",system-ui,-apple-system,sans-serif;
+    line-height:1.75;
+    font-size:15px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px 60px;}
+
+  header{
+    background:linear-gradient(135deg,#0e2c54 0%,#123a6d 55%,#1c5cb8 100%);
+    color:#fff;padding:44px 0 38px;margin-bottom:28px;
+    border-bottom:4px solid var(--accent);
+  }
+  header .wrap{padding-bottom:0;}
+  h1{font-size:30px;font-weight:700;letter-spacing:.02em;line-height:1.35;}
+
+  h2.sec{
+    font-size:20px;color:var(--brand);margin:34px 0 16px;
+    padding-left:13px;border-left:5px solid var(--accent);line-height:1.4;
+  }
+  h2.sec small{font-size:13px;color:var(--ink-3);font-weight:400;margin-left:10px;}
+
+  /* 高频个股表 */
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:var(--shadow);font-size:13.5px;}
+  thead th{background:var(--brand);color:#fff;text-align:left;padding:11px 14px;font-weight:600;font-size:13px;white-space:nowrap;}
+  tbody td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2);}
+  tbody tr:nth-child(even){background:#f8fafd;}
+  tbody tr:hover{background:#f0f5fc;}
+  td .sname{font-weight:700;color:var(--ink);}
+  .hot{display:inline-block;min-width:22px;text-align:center;background:var(--accent);color:#fff;border-radius:12px;font-size:12px;font-weight:700;padding:0 7px;}
+  .brokers{color:var(--ink-3);font-size:12.5px;}
+
+  /* 券商卡片 */
+  .broker-card{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;
+  }
+  .broker-head{
+    padding:13px 22px;background:linear-gradient(90deg,#f2f6fc,#ffffff);
+    border-bottom:1px solid var(--line);border-left:5px solid var(--brand);
+  }
+  .broker-head h3{font-size:17.5px;color:var(--brand);}
+  .broker-body{padding:16px 22px 20px;}
+
+  .part-cap{font-size:13px;font-weight:700;color:var(--brand-2);letter-spacing:.08em;margin:4px 0 6px;}
+  .part-cap + ul.views{margin-bottom:6px;}
+  ul.views{margin-left:20px;}
+  ul.views li{font-size:13.8px;color:var(--ink-2);margin-bottom:7px;}
+
+  .stock{margin-bottom:10px;}
+  .stock .sname{font-weight:700;color:var(--ink);}
+  .stock .logic{font-size:13.8px;color:var(--ink-2);}
+  .stock .logic b{color:var(--ink);}
+
+  h2.industry-bar{
+    background:linear-gradient(135deg,#0e2c54 0%,#123a6d 55%,#1c5cb8 100%);
+    color:#fff;font-size:22px;font-weight:700;letter-spacing:.04em;
+    padding:14px 22px;border-radius:10px;margin:44px 0 20px;
+    box-shadow:var(--shadow);
+  }
+
+  .empty-note{
+    background:var(--card);border:1px dashed var(--line);border-radius:10px;
+    padding:14px 18px;font-size:13.5px;color:var(--ink-3);box-shadow:var(--shadow);
+  }
+
+  footer{
+    margin-top:36px;padding:20px 4px 0;border-top:1px solid var(--line);
+    font-size:12.5px;color:var(--ink-3);
+  }
+  @media (max-width:640px){
+    h1{font-size:23px;}
+    .broker-body{padding:14px 16px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>261128（周六）日报</h1>
+  </div>
+</header>
+
+<div class="wrap">
+
+
+  <h2 class="industry-bar">机械</h2>
+
+  <h2 class="sec">一、高频共识个股<small>被多家券商集中推荐的标的</small></h2>
+  <table>
+    <thead>
+      <tr><th style="width:110px;">个股</th><th style="width:64px;">热度</th><th>推荐券商</th><th style="width:46%;">核心逻辑一句话</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="sname">震裕科技</span></td><td><span class="hot">3</span></td><td class="brokers">CC电新 / 卖方观点 / 市场资讯（固态电池链）</td><td>深度绑定宁德/亿纬，2027年主业净利有望超20亿；"主业+机器人（ASP超3万、今年收入破5亿）+卫星（国星宇航整星制造）"三极增长成型，三维估值看千亿市值</td></tr>
+      <tr><td><span class="sname">芯碁微装</span></td><td><span class="hot">3</span></td><td class="brokers">财通机械 / 市场资讯（光刻机链）/ 市场资讯（载板设备链）</td><td>PCB曝光设备龙头延伸半导体WLP/PLP，价值量大幅提升、供不应求；国产光刻机交付与FC-BGA载板设备交期拉长（6→30个月）带来替代窗口</td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec">二、分券商观点详录</h2>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>财通证券（机械）</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>配置思路：关注PCB、半导体、CPU设备龙头，近四个月跌幅靠前、位置低，但调研显示基本面扎实、龙头有护城河，看好AI主线下的强者恒强、优胜劣汰方向。</li>
+        <li>PCB设备龙头首选芯碁微装：PCB为主业（曝光机、二氧化碳打孔机），延伸至半导体设备WLP2000、PLP2000，价值量大幅提升、供不应求，已打入核心客户、板级封装迈出步伐；半导体化后优先级高于其他PCB设备企业。方向内其他标的：钻孔设备大族数控、TGV电友激光、钻针鼎泰高科、镀铜宏田股份。</li>
+        <li>备选方向：消费电子设备（天准、博克、博众、快克，业务组合为端侧+PCB+机器人，明年大客户二十周年庆典下库存合理）；二线厂商（明报、新锐、金刚石散热沃德国际精工）。优先选头部且有边际变化的公司，后续分化后按各自布局和护城河再分类。</li>
+        <li>物理AI将成贯穿明年全年主线：中美全球共振+大模型裂变。方向一数采为边际变化最大赛道（OpenAI等大厂数据采集订单十倍以上增长）：数据采集设备（电子手套福莱新材、惯性导航华依科技、奥比中光）、直接供应北美大厂的数据供应商（奥雅股份、凡拓数创）。方向二T链：12月关注特斯拉产线单周数据提升及三代机器人发布展示，推荐双环传动、恒帅股份，建议关注福赛科技。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>国海证券（机械）</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">推荐个股</div>
+      <div class="stock"><span class="sname">九州一轨：</span><span class="logic">国海机械长期推荐重点标的，硅光晶圆切割与金刚石两块科技新业务具备强阿尔法。公司通过收购晶禧半导体（<b>4.15亿元</b>，2026-2028年业绩承诺净利3000/4000/5000万元，三季度单季净利率<b>54.2%</b>）、设立通创九州（持股40%）、增资江苏通用进入半导体。江苏通用海外设备订单超<b>1亿美元</b>（客户含Coherent、Lumentum）。金刚石散热为至少大几百亿至千亿级赛道，北京项目一期投产（总投资<b>8亿元</b>、3条产线、达产年交付<b>6000万颗</b>单晶金刚石器件），远期内蒙古规划年产<b>10亿颗</b>。2027年轨交主业困境反转+晶禧扩产数倍利润弹性+金刚石放量，当前股价回调较多、性价比突出。</span></div>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>东方证券</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>特斯拉Optimus持续推进、边际加速，国产具身零部件企业有望受益：12月1-2日人形机器人峰会Optimus计划现场演示，12月3日召开股东大会，未来两个月内真实演示视频有望发布。</li>
+        <li>FSD V15通过升级视觉编码器使安全关键场景处理能力提升25倍，并实现FSD、Robotaxi与Optimus共享，印证特斯拉在具身模型领域具备综合优势。</li>
+        <li>特斯拉在TomorrowX峰会提出Optimus最先有望在重工业领域（采矿、矿石冶炼）大规模商用，预期未来12-18个月可完成倒垃圾、洗碗收纳等家务劳动。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>国泰海通证券</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>小鹏发布图灵具身智能架构，以第二代VLA为基础向上拓展、向下融合，打通System2（任务规划）、System1（行动策略）、System0（底层实时控制）到物理硬件执行的完整链路，环境理解、身体感知与实际行动形成闭环。</li>
+        <li>小鹏采用"一套基础设施、两类产品"思路，智能汽车与人形机器人共享算力、数据平台、控制与安全技术，汽车研发测试制造经验可复用至机器人，IRON机器人即将量产。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>西部证券（机械）</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">推荐个股</div>
+      <div class="stock"><span class="sname">龙旗科技：</span><span class="logic">投资者交流日要点：目标2027年利润增长<b>30%以上</b>、2030年营收<b>1000亿元</b>。机器人业务2026年数据采集设备累计交付超万台，决策与控制系统（大小脑）已有2027年在手订单，2030年目标收入较2026年增长十倍以上；AI原生设备中智能眼镜为Meta Ray-Ban主力供应商、与谷歌合作开发硬件平台，为唯一确定可达百万级出货品类；AIDC子公司安瑞可主做北美AI数据中心基础设施，2030年目标收入<b>100亿元</b>。</span></div>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>CC电新</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">推荐个股</div>
+      <div class="stock"><span class="sname">震裕科技：</span><span class="logic">机器人加仓首选票。深度绑定宁德、亿纬等头部客户，受益储能高景气，大储结构件产能充分释放，2026H1归母净利润<b>4.4亿元</b>（同比+108%），预计全年净利<b>12+亿元</b>、2027年有望超<b>20亿元</b>。机器人从丝杠延伸至线性执行器、灵巧手等整机硬件，ASP超<b>3万元</b>，泰国24条自动化产线年内落地，今年收入有望破<b>5亿元</b>；卫星携手国星宇航布局整星自动化制造，首条产线Q4投产，2027年建成年产<b>1000台</b>产能。三维估值：主业400亿+机器人350亿+卫星250亿，看千亿市值。</span></div>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>卖方观点（市场转发）</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">推荐个股</div>
+      <div class="stock"><span class="sname">震裕科技：</span><span class="logic">主业高增长、储能卡位牢固；新业务爆发，机器人+卫星双轮驱动；三维估值（主业400亿、机器人350亿、卫星250亿）看千亿市值，当前底部确认，可转债落地在即，估值弹性巨大，建议重点加仓。</span></div>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>市场点评</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>高盛发表研报：人形机器人行业正由技术验证、实验室演示及封闭数据收集，进入为期多年的真实世界工业及商业部署阶段；中国将继续为全球最大实体AI区域市场，人形机器人出货量2030年约<b>52.4万部</b>、2035年约<b>330万部</b>，占全球约650万部出货量的51%，对应全球可触及市场规模<b>1380亿美元</b>。</li>
+        <li>高盛：中国需求正由技术验证转向真实生产力，2025-2035年研究/教育/数据工厂用途占比由约42%收缩至约5%，工业营运及商业/消费应用合计扩至约240万部（占2035年中国总需求约95%）；2027-2029年为过渡期，2030年后随BOM成本下降、执行器架构标准化进入广泛商业扩张。</li>
+      </ul>
+      <div class="part-cap">推荐个股</div>
+      <div class="stock"><span class="sname">共达电声：</span><span class="logic">依托股东韦豪创芯（管理规模<b>300亿</b>）的半导体生态赋能，转型半导体上游平台化公司。已收购欧洲技术团队设立镝嘉公司（核心为超硬材料精密加工专利），镝嘉已通过韩国KNG向海力士送样碳化硅喷淋头并拿到合格检测报告；市场预期后续切入金刚石PCB钻针赛道，纯金刚石钻针打孔能力达<b>15000-20000个</b>，对标鼎泰高科、中钨高新。弹性标的，需持续跟踪科技板块反弹与股东层面布局动向。</span></div>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>市场资讯</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>7台国产M-LED光刻机集中出货交付惠科股份，荷兰表态抵制美国对华光刻机出口限制：国产设备从零到一交付与外部约束边际缓和同时定价，光刻机概念半日+7.54%。标的：北方华创、中微公司、拓荆科技、芯源微、华海清科、精测电子、芯碁微装、长川科技、惠科股份。</li>
+        <li>宇树科技王兴兴判断5-10年内中国机器人年产量或超汽车（超2000万台），具身智能临界点乐观2-3年、最慢5-10年；政策端"十五五"规划纲要明确推动具身智能成为新经济增长点，核心零部件先于整机进入业绩兑现期。标的：宇树科技、三花智控、拓普集团、绿的谐波、双环传动、鸣志电器、汇川技术、埃斯顿、柯力传感。</li>
+        <li>高工锂电年会明确固态电池先落地人形机器人、低空飞行器与电摩场景，再向车端规模化迁移；利元亨今年交付数百兆瓦级全固态电池整线设备。标的：亿纬锂能、国轩高科、利元亨、先导智能、当升科技、容百科技、欣旺达、均胜电子。</li>
+        <li>FC-BGA基板设备交期由6个月拉长至30个月，载板扩产卡在设备端，国产设备与材料获替代窗口。标的：兴森科技、深南电路、沪电股份、生益科技、华正新材、金安国纪、崇达技术、大族数控、芯碁微装、鼎泰高科。</li>
+        <li>英伟达暂停向东南亚四国交付AI服务器，管制外溢至区域算力部署，海外服务器链订单能见度下降。标的（风险敞口/转向受益）：工业富联、沪电股份、生益科技、立讯精密、中际旭创、新易盛、天孚通信、沃尔核材、麦格米特、欧陆通。</li>
+        <li>张家口宣化产业园全自动造雪机、国产化索道订单爆满排至2029年，冰雪装备2025年市场规模846.6亿元（同比+34.79%）、2026年有望破千亿。标的：冰轮环境、冰山冷热、雪人集团、长白山、吉林化纤、三夫户外、探路者、牧高笛、中体产业、大连圣亚。</li>
+        <li>AI算力拉动高端电子树脂扩产，覆铜板上游材料进入紧平衡：电子布、电子树脂、铜箔三类主材同时吃紧，M8以上等级覆铜板对树脂体系提出全新要求。标的：生益科技、东材科技、宏昌电子、濮阳惠成、华正新材、南亚新材、金安国纪、超声电子、道生天合、联瑞新材。</li>
+        <li>胡塞武装袭击沙特最大炼油厂，油价三日累涨近6%，传导顺序为上游开采、油服工程、油运、炼化。标的：中国海油、中国石油、中海油服、海油工程、中曼石油、贝肯能源、石化油服、通源石油、海默科技、中远海能。</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <h2 class="industry-bar">军工</h2>
+
+  <h2 class="sec">一、高频共识个股<small>被多家券商集中推荐的标的</small></h2>
+  <div class="empty-note">本期没有被 3 家及以上券商集中推荐的个股。中国卫星、航天电子、上海瀚讯、航天智装、铖昌科技、斯瑞新材、铂力特、超捷股份、广联航空各获 2 家推荐（均为商业航天/卫星互联网主题名单）。</div>
+
+  <h2 class="sec">二、分券商观点详录</h2>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>国海证券（军工）</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>周报（11.23-11.29）：中证军工本周+5.78%（5/30）。涨幅前五：利君股份+49.84%、拓璞数控+39.48%、江顺科技+32.95%、长盈通+29.88%、华丰科技+29.01%；东华测试、晨曦航空、新雷能、索辰科技、华曙高科等涨幅超20%。</li>
+        <li>本周重要新闻：中科宇航力箭二号遥三、遥四火箭并行总装（从单发研制转向多箭并行）；美空军与波音签署第13批次KC-46A加油机合同（28.2亿美元、15架，累计203架完成初始采购）；FCC附条件批准SpaceX组建Starmind太空数据中心星座（至多100万颗卫星）；工信部等3部门印发《新一代通信网建设实施方案》（2030年低轨卫星互联网系统基本建成）。</li>
+        <li>航展前瞻：歼-35A将在航展首次以真机形式亮相并近距离静态展示，歼-10C同步静态亮相；空军选派33型60余件装备参展，歼-35A、歼-20A、歼-16、运-20B、运油-20A将分别进行空中飞行展示，静态展示涵盖运-20B、新一代预警雷达等。</li>
+        <li>本周交流：北方导航、苏试试验；下周交流：国科天成。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>财通证券（军工）</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>内需基本盘保障性强：军费历年增速均在7%以上，高于GDP增速及其他制造业行业增速。</li>
+        <li>军贸已带来不亚于国内军费开支的体量，国家或重点发展，能带动经济发展并在现代战争中检验武器装备。</li>
+        <li>装备升级：无人化、智能化、商业航天等新兴产业2027年将远超军费平均增长。</li>
+        <li>配置倾向：优选央国企航空类资产为主，同时关注无人化、智能化、军贸方向有特殊表现的板块；当前军工属2026年表现不佳板块，预计2027年迎来绝地反击。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>市场资讯</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>神舟二十四号首次搭载外籍航天员，千帆星座年内目标324颗（在轨274颗、远期超1.5万颗）；今年我国已完成80次航天发射，卫星互联网组网任务占比近三分之一；1-10月航天器及运载火箭制造利润增长63.2%、航天相关设备制造增长41.7%。标的：中国卫星、航天电子、上海瀚讯、航天智装、铖昌科技、斯瑞新材、铂力特、超捷股份。</li>
+        <li>FCC附条件批准SpaceX部署至多100万颗卫星组建Starmind太空数据中心星座，为美国监管机构首次此类许可；国内同向推进：国星宇航"星算"计划02组卫星首批第三方在轨测试（天秤座卫星标称算力32PFLOPS）；2025年中国商业航天市场规模2.83万亿元、2026年预计3.5万亿元（同比+20%以上）。标的：中国卫星、航天电子、上海瀚讯、航天智装、铖昌科技、复旦微电、斯瑞新材、铂力特、超捷股份、广联航空。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>市场点评</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>马斯克称在满足一定条件前提下SpaceX未来市值可能达到当前全球经济规模的约100万倍，并呼吁投资者持有；其本人承认达成难度极大但存在可行路径，此前亦曾发表类似观点但未提供事实依据或时间表。与此同时，SpaceX与特斯拉的合并谈判已进入实操阶段，两家公司合计市值接近3.4万亿美元。</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <h2 class="industry-bar">房地产</h2>
+
+  <h2 class="sec">一、高频共识个股<small>被多家券商集中推荐的标的</small></h2>
+  <div class="empty-note">本期没有被 3 家及以上券商集中推荐的个股。</div>
+
+  <h2 class="sec">二、分券商观点详录</h2>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>财通证券（地产）</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>政策信号：国常会虽未直接提及地产，但"加快储备、积极推出新的增量政策"的表述与过去几轮大地产政策前的重要会议类似，对后市表现有信心。</li>
+        <li>新周期两大特点：新房供给明显收缩、供给弹性变小（地方政府即使有意多出让土地，开发商无能力承接）；开发商格局更优（融资分化明显，有稳定融资能力的房企才有稳定投资能力，格局进一步向央国企集中，有利于利润率回升）。</li>
+        <li>2027年为拐点之年：论据一，需求稳定下的供给收缩——明年最晚三季度或四季度看到新房供给明显收缩，核心城市二手房挂牌量持续下降，明年上海、北京、深圳及部分二线城市能看到价格企稳，成都、杭州补跌后也能大范围企稳；论据二，利率下行空间——若LPR再降10BP、公积金贷款利率降20-30BP，加权房贷利率可降至2.5以下，很多城市资金回报率已达该水平，带动新周期第一轮企稳回升。</li>
+        <li>估值框架：PB-ROE框架下，稳态中国大陆开发商ROE稳定在7%-10%区间，对应PB下限0.5倍、上限2倍；当前港股内房股多处于区间下限甚至低于0.5，赔率相当高，若明年拐点兑现向上弹性非常大。</li>
+        <li>择股逻辑：短期超跌标的（10-11月大量公司经历30%左右回撤，短期1-2周涨幅更大），最典型为绿城中国、中国金茂、越秀地产；中期配置偏大体量、近期仍积极拿地的公司，推荐华润置地、中国海外发展、建发国际。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>华泰固收</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>地产周度观察（11.23-11.27）：郑州提高现房公积金贷款额度，购买本市现房销售项目申请公积金贷款时可核减一套住房套数。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="broker-card">
+    <div class="broker-head"><h3>市场观点</h3></div>
+    <div class="broker-body">
+      <div class="part-cap">行业观点</div>
+      <ul class="views">
+        <li>上海二手房挂牌量下降源于本轮房地产行业深度供给出清：2021年前后开始的拿地和开工大幅持续下降已近6年、累计下降约80%；从新房拿地到二手房挂牌的传导链约3.5-4年，过去小周期中来不及反应，2021年开始的下降势能直到2025年末才开始反应。</li>
+        <li>本轮开工和拿地将累计下降接近90%、持续时间至少8年以上，可完整反应4年供给链条传递；二手房新增挂牌量仍将至少走弱3年甚至更长时间，各城市因成交热度不同挂牌量余额差异更大，这解释了上海二手房挂牌量余额下降最多。</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <footer>
+    <p><b>数据来源：</b>进门财经（Comein）路演纪要、券商点评、内资研报（2026年11月28日单日：机械设备纪要2篇/点评15条/研报2篇，国防军工纪要1篇/点评6条/研报0篇，房地产纪要1篇/点评3条/研报0篇）。整理口径：行业性观点与个股名单均按原始数据顺序列出；仅主线围绕单一个股的专题内容列入"推荐个股"。个别标的由其他团队覆盖但与本行业产业链高度相关的，已注明。</p>
+    <p style="margin-top:6px;"><b>免责声明：</b>本简报仅为信息整理与学习交流之用，不构成任何投资建议。所载券商观点不代表本平台立场，预测数据存在不确定性，据此操作风险自担。股市有风险，投资需谨慎。</p>
+  </footer>
+
+</div>
+</body>
+</html>
